@@ -168,8 +168,28 @@ export const projects: Project[] = [
   {
     slug: "pomomood",
     name: "PomoMood",
-    shortDescription: "Aplicación de productividad basada en la técnica Pomodoro, con ejercicios de respiración.",
+    shortDescription:
+      "Timer Pomodoro que, antes de empezar, te guía con un ejercicio breve de respiración, atención o planificación para entrar en foco.",
+    description:
+      "Aplicación de productividad basada en la técnica Pomodoro. Antes de cada bloque propone una preparación de entre 30 segundos y 2 minutos, según cómo llegues: respirar, escribir o moverte. Después, 25 minutos de foco y 5 de descanso, con un descanso largo cada cuatro Pomodoros.",
     category: "Productividad",
-    status: "experimental",
+    status: "online",
+    url: "https://www.pomomood.com",
+    cover: {
+      src: "/projects/pomomood/cover.webp",
+      alt: "Pantalla principal de PomoMood con el timer de 25 minutos y la preparación antes de empezar.",
+      width: 2400,
+      height: 1500,
+      device: "desktop",
+    },
+    gallery: [
+      {
+        src: "/projects/pomomood/mobile.webp",
+        alt: "PomoMood en un teléfono.",
+        width: 780,
+        height: 1688,
+        device: "mobile",
+      },
+    ],
   },
 ];

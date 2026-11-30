@@ -217,8 +217,8 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
 
         <header className="mt-8 grid gap-6 border-t border-signal pt-6 md:mt-12 md:grid-cols-12 md:gap-8">
           <p className="label-mono text-signal md:col-span-1">{String(index + 1).padStart(2, "0")}</p>
-          <div className="md:col-span-11">
-            <h1 className="font-wide text-[clamp(2.75rem,9vw,8rem)] leading-[0.86] font-extrabold tracking-[-0.04em] uppercase">
+          <div className="min-w-0 md:col-span-11">
+            <h1 className="font-wide text-[clamp(2.1rem,9vw,8rem)] leading-[0.86] font-extrabold tracking-[-0.04em] uppercase">
               {project.name}
             </h1>
             <div className="mt-6 flex flex-wrap items-end justify-between gap-6">

@@ -42,7 +42,7 @@ export const copy = {
   projects: {
     eyebrow: "Proyectos",
     title: "Proyectos personales",
-    lede: "Productos propios publicados y en desarrollo. Cada uno tiene su ficha.",
+    lede: "Productos propios en producción. Cada uno tiene su ficha.",
     indexLabel: "Índice de proyectos",
     workshopEyebrow: "En el taller",
     workshopTitle: "En desarrollo",

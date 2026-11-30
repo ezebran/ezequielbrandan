@@ -50,7 +50,8 @@ export function Projects() {
   }));
 
   const onlineCount = projects.filter(isShipped).length;
-  const meta = `${onlineCount} online · ${projects.length - onlineCount} en desarrollo`;
+  const inProgress = projects.length - onlineCount;
+  const meta = inProgress > 0 ? `${onlineCount} online · ${inProgress} en desarrollo` : `${onlineCount} online`;
 
   return (
     <section id="proyectos" aria-labelledby="proyectos-title" className="py-24 md:py-36">
